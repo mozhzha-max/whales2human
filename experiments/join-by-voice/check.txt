@@ -1,0 +1,118 @@
+SHA-256 of the table as pinned: True
+wearer codas credited to the wearer on two tags: 102
+removed in order: {'non-wearer codas': 2353, 'rule 2': 1269, 'rule 5': 76, 'rule 1': 2, 'rule 3': 84, 'rule 4': 44}
+opportunities in all 878, joins 242, dates 14, sum of p 240.87
+scored exchanges 24, opportunities 351, joins 81, dates 8, on 2 March 204
+
+PLANNED: join in (0, 1] s
+    24 exchanges, 351 opportunities, 81 joins, sum of p 90.02
+    spread   14.095  middle of shuffles  10.022  p = 0.0694  in blocks of six p = 0.0820
+    gain     +1.034  middle of shuffles  -2.616  p = 0.0186  in blocks of six p = 0.0486
+  without 2 March 2015 (scores dropped, baseline unchanged)
+    12 exchanges, 147 opportunities, 27 joins, sum of p 35.84
+    spread    7.012  middle of shuffles   4.538  p = 0.0950  in blocks of six p = 0.1248
+    gain     +0.539  middle of shuffles  -1.229  p = 0.0840  in blocks of six p = 0.1004
+[878 opportunities in all, 169 with the outcome]
+0.2 to 1 s: (0.2, 1]
+    24 exchanges, 351 opportunities, 63 joins, sum of p 62.82
+    spread   12.460  middle of shuffles  10.229  p = 0.2156  in blocks of six p = 0.1464
+    gain     -0.343  middle of shuffles  -2.465  p = 0.0702  in blocks of six p = 0.0616
+[878 opportunities in all, 107 with the outcome]
+1 to 3 s: (1, 3]
+    24 exchanges, 351 opportunities, 56 joins, sum of p 32.04
+    spread   16.216  middle of shuffles  10.359  p = 0.0414  in blocks of six p = 0.1956
+    gain     +2.926  middle of shuffles  +1.210  p = 0.1210  in blocks of six p = 0.1406
+[1146 opportunities in all, 257 with the outcome]
+MIRROR: wearer began in [t - 1, t)
+    29 exchanges, 468 opportunities, 83 joins, sum of p 110.18
+    spread   30.462  middle of shuffles  15.714  p = 0.0004  in blocks of six p = 0.0002
+    gain     +5.562  middle of shuffles  -1.604  p = 0.0002  in blocks of six p = 0.0004
+  mirror without 2 March 2015
+    16 exchanges, 217 opportunities, 38 joins, sum of p 49.00
+    spread   15.498  middle of shuffles   7.934  p = 0.0056  in blocks of six p = 0.0114
+    gain     +2.954  middle of shuffles  -0.417  p = 0.0052  in blocks of six p = 0.0064
+[954 opportunities in all, 314 with the outcome]
+WITH cues that share a click
+    27 exchanges, 401 opportunities, 115 joins, sum of p 124.84
+    spread   18.608  middle of shuffles  11.514  p = 0.0102  in blocks of six p = 0.0116
+    gain     +1.675  middle of shuffles  -3.800  p = 0.0090  in blocks of six p = 0.0098
+
+OTHER READINGS
+ridge term b^2 instead of b^2 / 2
+    24 exchanges, 351 opportunities, 81 joins, sum of p 90.98
+    spread   15.144  middle of shuffles  10.277  p = 0.0382  in blocks of six p = 0.0650
+    gain     +1.627  middle of shuffles  -2.594  p = 0.0078  in blocks of six p = 0.0372
+without 2 March 2015, also not used to train the baseline
+    12 exchanges, 147 opportunities, 27 joins, sum of p 37.35
+    spread    7.577  middle of shuffles   4.492  p = 0.0526  in blocks of six p = 0.0782
+    gain     +0.800  middle of shuffles  -0.700  p = 0.0958  in blocks of six p = 0.1106
+[878 opportunities in all, 103 with the outcome]
+1 to 3 s, only if the FIRST wearer start after the cue lies there
+    24 exchanges, 351 opportunities, 54 joins, sum of p 31.12
+    spread   16.834  middle of shuffles  10.408  p = 0.0344  in blocks of six p = 0.2686
+    gain     +2.545  middle of shuffles  +0.889  p = 0.1216  in blocks of six p = 0.2776
+
+BY EXCHANGE AND VOICE (planned score)
+tag     exchange voice opportunities joins sum_of_p expected spread_part
+sw061b       24     2            18     6    5.975    4.175       0.712
+sw061b       24     3            12     1    2.909    2.033       0.421
+sw061b       24     4             8     1    2.273    1.589       0.166
+sw061b       24     5             1     0    0.291    0.203       0.059
+sw061b       27     2            12     4    3.533    2.806       0.431
+sw061b       27     3             3     0    0.888    0.706       0.413
+sw061b       27     4             2     0    0.615    0.488       0.241
+sw061b       28     2            30    14   10.886   12.271       0.234
+sw061b       28     3             7     0    0.889    1.002       0.669
+sw061b       28     4             5     0    0.644    0.726       0.430
+sw061b       29     2             3     0    0.023    0.000       0.000
+sw061b       29     3             3     0    0.013    0.000       0.000
+sw061b       37     2            21    17    8.122   15.066       0.240
+sw061b       37     3             4     0    1.043    1.934       1.537
+sw061b       41     2             6     0    1.931    0.000       0.000
+sw061b       41     3             3     0    0.010    0.000       0.000
+sw061b       42     2            10     3    2.788    2.448       0.104
+sw061b       42     3             2     0    0.418    0.367       0.155
+sw061b       42     4             3     0    0.212    0.186       0.050
+sw061b       43     2            13     2    3.757    2.211       0.016
+sw061b       43     3             2     0    0.290    0.171       0.043
+sw061b       43     4             3     1    1.050    0.618       0.130
+sw061b       46     2             8     0    0.060    0.000       0.000
+sw061b       46     3             2     0    0.004    0.000       0.000
+sw061b       53     2             5     3    2.230    2.527       0.074
+sw061b       53     4             2     0    0.417    0.473       0.230
+sw061b       54     2             4     0    0.211    0.133       0.028
+sw061b       54     3             7     1    1.375    0.865       0.013
+sw061b       54     4             1     0    0.003    0.002       0.000
+sw061b       60     2             2     1    0.549    0.416       0.372
+sw061b       60     3             2     0    0.770    0.584       0.314
+sw078a        6     2             4     3    1.656    1.508       1.108
+sw078a        6     3             4     1    1.030    0.938       0.003
+sw078a        6     4             7     1    1.680    1.530       0.138
+sw078a        6     6             1     0    0.494    0.450       0.213
+sw078a        6     7             1     0    0.153    0.139       0.030
+sw078a        6    10             1     0    0.477    0.434       0.202
+sw078a        7     2             1     1    0.173    0.185       0.968
+sw078a        7     3             9     0    1.132    1.215       0.860
+sw078a        7     4            12     4    3.354    3.600       0.039
+sw078c        9     2             2     0    0.692    0.000       0.000
+sw078c        9     3             2     0    0.924    0.000       0.000
+sw085a       16     2            11     7    4.346    5.068       0.671
+sw085a       16     3            10     2    3.372    3.932       0.842
+sw090a       18     3             4     0    0.055    0.000       0.000
+sw090a       18     4             3     0    0.021    0.000       0.000
+sw090a       22     2             5     0    2.052    0.000       0.000
+sw090a       22     3             2     0    0.208    0.000       0.000
+sw103a        3     2             7     0    1.262    0.000       0.000
+sw103a        3     3             4     0    0.728    0.000       0.000
+sw106a        1     2            10     2    3.100    1.800       0.017
+sw106a        1     3             3     0    0.289    0.168       0.042
+sw106a        1     4             2     0    0.056    0.032       0.002
+sw106a        5     2             7     0    0.956    0.000       0.000
+sw106a        5     3             2     0    0.107    0.000       0.000
+sw106b        2     2             3     2    1.156    1.235       0.337
+sw106b        2     3             5     0    0.716    0.765       0.463
+sw115b        1     2             2     0    1.001    0.362       0.152
+sw115b        1     3             7     1    1.767    0.638       0.115
+sw119a        6     2             5     3    2.065    2.144       0.277
+sw119a        6     3             8     0    0.815    0.846       0.532
+sw119a        6     4             3     0    0.010    0.010       0.000

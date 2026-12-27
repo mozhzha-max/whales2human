@@ -1,0 +1,9 @@
+observed p 0.0650
+sd 0.0: p <= .05 in 4%, p below the observed in 4.5% of 200 worlds
+sd 0.4: p <= .05 in 12%, p below the observed in 13.5% of 200 worlds
+sd 0.6: p <= .05 in 25%, p below the observed in 26.0% of 200 worlds
+sd 0.8: p <= .05 in 42%, p below the observed in 44.0% of 200 worlds
+sd 1.0: p <= .05 in 58%, p below the observed in 60.5% of 200 worlds
+sd 1.2: p <= .05 in 75%, p below the observed in 77.5% of 200 worlds
+sd 1.5: p <= .05 in 88%, p below the observed in 88.5% of 200 worlds
+sd 2.0: p <= .05 in 98%, p below the observed in 98.5% of 200 worlds

@@ -1,0 +1,55 @@
+{'wearer already calling': 349, 'shares a click with a wearer coda': 76, 'used': 878, 'no wearer coda in the last 60 s': 920, 'fewer than three clicks': 2, 'another voice began in the last second': 84, 'wearer coda credited to two wearers': 44}
+all opportunities 878, joins 242, expected 240.9
+PLANNED: 24 exchanges, 351 opportunities, 81 joins, spread 14.10 p 0.0708 (blocks 0.0824), gain +1.03 nats +0.0029 each p 0.0212 (blocks 0.0498)
+
+by date
+ 2014-04-16: 3 exchanges, 32 opportunities, 4 joins, spread 0.86 p 0.4270 (blocks 0.4200), gain +0.09 nats +0.0027 each p 0.2070 (blocks 0.1950)
+ 2014-04-29: 1 exchanges, 16 opportunities, 3 joins, spread 0.81 p 0.1250 (blocks 0.0820), gain -0.00 nats -0.0002 each p 0.2810 (blocks 0.0910)
+ 2015-03-02: 12 exchanges, 204 opportunities, 54 joins, spread 7.08 p 0.1670 (blocks 0.1820), gain +0.50 nats +0.0024 each p 0.0510 (blocks 0.1130)
+ 2015-03-19: 3 exchanges, 44 opportunities, 10 joins, spread 3.56 p 0.2080 (blocks 0.2430), gain -0.29 nats -0.0065 each p 0.2410 (blocks 0.1950)
+ 2015-03-26: 1 exchanges, 21 opportunities, 9 joins, spread 1.51 p 0.0720 (blocks 0.2360), gain +0.18 nats +0.0087 each p 0.0970 (blocks 0.2270)
+ 2015-03-31: 2 exchanges, 14 opportunities, 0 joins, spread 0.00 p 1.0000 (blocks 1.0000), gain +0.48 nats +0.0341 each p 0.0060 (blocks 0.1340)
+ 2016-04-12: 1 exchanges, 11 opportunities, 0 joins, spread 0.00 p 1.0000 (blocks 1.0000), gain +0.22 nats +0.0199 each p 0.4710 (blocks 0.5980)
+ 2016-04-24: 1 exchanges, 9 opportunities, 1 joins, spread 0.27 p 0.2760 (blocks 0.5230), gain -0.14 nats -0.0154 each p 0.2760 (blocks 0.5230)
+
+without one date
+ -2014-04-16: 21 exchanges, 319 opportunities, 77 joins, spread 13.23 p 0.0610 (blocks 0.0920), gain +0.95 nats +0.0030 each p 0.0220 (blocks 0.0590)
+ -2014-04-29: 23 exchanges, 335 opportunities, 78 joins, spread 13.29 p 0.0940 (blocks 0.1060), gain +1.04 nats +0.0031 each p 0.0260 (blocks 0.0520)
+ -2015-03-02: 12 exchanges, 147 opportunities, 27 joins, spread 7.01 p 0.0950 (blocks 0.1320), gain +0.54 nats +0.0037 each p 0.0930 (blocks 0.0990)
+ -2015-03-19: 21 exchanges, 307 opportunities, 71 joins, spread 10.53 p 0.0900 (blocks 0.1170), gain +1.32 nats +0.0043 each p 0.0250 (blocks 0.0720)
+ -2015-03-26: 23 exchanges, 330 opportunities, 72 joins, spread 12.58 p 0.1320 (blocks 0.1070), gain +0.85 nats +0.0026 each p 0.0380 (blocks 0.0760)
+ -2015-03-31: 22 exchanges, 337 opportunities, 81 joins, spread 14.10 p 0.0760 (blocks 0.0610), gain +0.56 nats +0.0016 each p 0.0290 (blocks 0.0410)
+ -2016-04-12: 23 exchanges, 340 opportunities, 81 joins, spread 14.10 p 0.0710 (blocks 0.0770), gain +0.82 nats +0.0024 each p 0.0220 (blocks 0.0450)
+ -2016-04-24: 23 exchanges, 342 opportunities, 80 joins, spread 13.83 p 0.0580 (blocks 0.0610), gain +1.17 nats +0.0034 each p 0.0130 (blocks 0.0370)
+
+checks
+starts 0.2 to 1 s after the cue: 24 exchanges, 351 opportunities, 63 joins, spread 12.46 p 0.2190 (blocks 0.1420), gain -0.34 nats -0.0010 each p 0.0720 (blocks 0.0675)
+starts 1 to 3 s after the cue: 24 exchanges, 351 opportunities, 56 joins, spread 16.22 p 0.0425 (blocks 0.2105), gain +2.93 nats +0.0083 each p 0.1240 (blocks 0.1450)
+with cues that share a click: 27 exchanges, 401 opportunities, 115 joins, spread 18.61 p 0.0115 (blocks 0.0110), gain +1.68 nats +0.0042 each p 0.0110 (blocks 0.0110)
+mirror, wearer began in the second before the voice: 29 exchanges, 468 opportunities, 83 joins, spread 30.46 p 0.0015 (blocks 0.0005), gain +5.56 nats +0.0119 each p 0.0005 (blocks 0.0005)
+
+voices: opportunities, joins, expected
+('sw061b', '24') {'3': (12, 1, 2.9), '2': (18, 6, 6.0), '4': (8, 1, 2.3), '5': (1, 0, 0.3)}
+('sw061b', '27') {'4': (2, 0, 0.6), '2': (12, 4, 3.5), '3': (3, 0, 0.9)}
+('sw061b', '28') {'2': (30, 14, 10.9), '3': (7, 0, 0.9), '4': (5, 0, 0.6)}
+('sw061b', '29') {'2': (3, 0, 0.0), '3': (3, 0, 0.0)}
+('sw061b', '37') {'2': (21, 17, 8.1), '3': (4, 0, 1.0)}
+('sw061b', '41') {'2': (6, 0, 1.9), '3': (3, 0, 0.0)}
+('sw061b', '42') {'2': (10, 3, 2.8), '3': (2, 0, 0.4), '4': (3, 0, 0.2)}
+('sw061b', '43') {'2': (13, 2, 3.8), '4': (3, 1, 1.1), '3': (2, 0, 0.3)}
+('sw061b', '46') {'2': (8, 0, 0.1), '3': (2, 0, 0.0)}
+('sw061b', '53') {'2': (5, 3, 2.2), '4': (2, 0, 0.4)}
+('sw061b', '54') {'3': (7, 1, 1.4), '2': (4, 0, 0.2), '4': (1, 0, 0.0)}
+('sw061b', '60') {'3': (2, 0, 0.8), '2': (2, 1, 0.5)}
+('sw078a', '6') {'2': (4, 3, 1.7), '4': (7, 1, 1.7), '3': (4, 1, 1.0), '6': (1, 0, 0.5), '7': (1, 0, 0.2), '10': (1, 0, 0.5)}
+('sw078a', '7') {'2': (1, 1, 0.2), '3': (9, 0, 1.1), '4': (12, 4, 3.4)}
+('sw078c', '9') {'2': (2, 0, 0.7), '3': (2, 0, 0.9)}
+('sw085a', '16') {'2': (11, 7, 4.3), '3': (10, 2, 3.4)}
+('sw090a', '18') {'3': (4, 0, 0.1), '4': (3, 0, 0.0)}
+('sw090a', '22') {'2': (5, 0, 2.1), '3': (2, 0, 0.2)}
+('sw103a', '3') {'2': (7, 0, 1.3), '3': (4, 0, 0.7)}
+('sw106a', '1') {'2': (10, 2, 3.1), '3': (3, 0, 0.3), '4': (2, 0, 0.1)}
+('sw106a', '5') {'2': (7, 0, 1.0), '3': (2, 0, 0.1)}
+('sw106b', '2') {'2': (3, 2, 1.2), '3': (5, 0, 0.7)}
+('sw115b', '1') {'2': (2, 0, 1.0), '3': (7, 1, 1.8)}
+('sw119a', '6') {'2': (5, 3, 2.1), '3': (8, 0, 0.8), '4': (3, 0, 0.0)}

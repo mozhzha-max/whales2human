@@ -1,5 +1,19 @@
 # Reproduce the findings
 
+## Join by voice
+
+[T-NEW](../theories/current/join-by-voice.md) · PR number pending · [Plan](join-by-voice/plan.md) · [Output](join-by-voice/output.txt) · [Bound](join-by-voice/bound.txt) · [After the score](join-by-voice/posthoc.txt) · [Second program](join-by-voice/check.txt). Needs numpy (made with 2.5.3, Python 3.11 or later). `T` is the [S19A](../SOURCES.md#s19a-retagged-deployment) table, checked against [inputs.sha256](join-by-voice/inputs.sha256) by the program.
+
+```sh
+python3 -I experiments/join-by-voice/score.py "$T"             # half a minute
+python3 -I experiments/join-by-voice/check.py "$T" tools/coda-pairs.csv
+python3 -I experiments/join-by-voice/posthoc.py "$T"
+python3 -I experiments/join-by-voice/score.py "$T" --bound     # two minutes on four cores
+```
+
+Expect `PLANNED: 24 exchanges, 351 opportunities, 81 joins, spread 14.10 p 0.0708 (blocks 0.0824)` and for the mirror `468 opportunities, 83 joins, spread 30.46 p 0.0015`. `--exposure` and `--power` give the two tables made before the score. No manual step.
+
+
 
 **T-3421 · Multi-site pilot-whale silence and spatial placebo (`S2760C`)** (`@kirill-developer`, [#3421](https://github.com/DenisSergeevitch/whales2human/pull/3421)) · [Result](../theories/failed/s2760c-multisite-pilot-silence.md) · [Frozen plan](s2760c-multisite-pilot-silence/plan.md) · [Checksums](s2760c-multisite-pilot-silence/inputs.sha256) · [Recount](s2760c-multisite-pilot-silence/results/recount.txt) · [Chart](s2760c-multisite-pilot-silence/pilot-silence-result.png). Instant offline recount & chart (`~3.6 MB` exported tables, zero downloads):
 

@@ -57,6 +57,8 @@ The gain is a log score: +0.065 makes the forecast about 7% better per start. In
 
 ## What is open
 
+- **Does it matter who is calling?** Not shown. Inside one exchange the wearer's joins differ between voices only a little more than by chance (p .071), and voices that begin just *after* the wearer differ as much ([T-NEW](join-by-voice.md), PR number pending). Any test of a favourite caller needs that mirror.
+
 - **What does a third whale say after two start together?** In [the third-coda test](third-coda.md), five of 19 close starts and five of 20 staggered starts had a listed return by the preselected tag wearer. None was the very next turn after the pair. Only one date had returns after both timings, and no three callers were securely identified. In the stronger [paired recording](../../experiments/third-coda/caller-results.md), two or three callers fit the timing.
 
 - **Does it matter when the clock starts?** In [a separate quarter-second forecast](../failed/onset-phase.md), a recent start helped at every offset. On 915 screened gaps, moving the first decision relative to the previous ending gave +0.0192 to +0.0421 bits per gap. A control using starts *after* the forecast bin scored as well on average. This leaves the direction unresolved.

@@ -1,0 +1,20 @@
+How the penalty of the baseline is written (score: 1 on b^2 / 2)
+ 0.0 on b^2 / 2: 24 exchanges, 351 opportunities, 81 joins, spread 12.04 p 0.1900 (blocks 0.1744), gain -0.22 nats -0.0006 each p 0.0752 (blocks 0.0930)
+ 0.5 on b^2 / 2: 24 exchanges, 351 opportunities, 81 joins, spread 13.32 p 0.1006 (blocks 0.1056), gain +0.58 nats +0.0017 each p 0.0352 (blocks 0.0614)
+ 1.0 on b^2 / 2: 24 exchanges, 351 opportunities, 81 joins, spread 14.10 p 0.0708 (blocks 0.0824), gain +1.03 nats +0.0029 each p 0.0212 (blocks 0.0498)
+ 2.0 on b^2 / 2: 24 exchanges, 351 opportunities, 81 joins, spread 15.14 p 0.0424 (blocks 0.0628), gain +1.63 nats +0.0046 each p 0.0112 (blocks 0.0382)
+ 4.0 on b^2 / 2: 24 exchanges, 351 opportunities, 81 joins, spread 16.46 p 0.0226 (blocks 0.0434), gain +2.34 nats +0.0067 each p 0.0036 (blocks 0.0276)
+ no baseline, one chance for all: 24 exchanges, 351 opportunities, 81 joins, spread 28.84 p 0.0002 (blocks 0.0028), gain +5.82 nats +0.0166 each p 0.0002 (blocks 0.0024)
+
+The same voices both ways? Joins less expected of each voice, after (heard) and before (not heard)
+ 62 voices in 24 exchanges, same sign in 31, opposite in 12, r +0.28, p 0.0984 with voices of an exchange dealt again
+
+Is it the voice that calls most, or the number 2?
+ after  busiest : 66 joins, 57.0 expected; the other voices 15, 24.0
+ after  number 2: 68 joins, 54.4 expected; the other voices 13, 26.6
+ before busiest : 64 joins, 52.1 expected; the other voices 19, 30.9
+ before number 2: 61 joins, 48.1 expected; the other voices 22, 34.9
+
+Like with like: the two activity inputs of the mirror as the only baseline, both ways
+ after : 24 exchanges, 351 opportunities, 81 joins, spread 30.30 p 0.0002 (blocks 0.0024), gain +5.81 nats +0.0166 each p 0.0002 (blocks 0.0020)
+ before: 29 exchanges, 468 opportunities, 83 joins, spread 30.46 p 0.0010 (blocks 0.0002), gain +5.56 nats +0.0119 each p 0.0002 (blocks 0.0002)
