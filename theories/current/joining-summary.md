@@ -57,7 +57,7 @@ The gain is a log score: +0.065 makes the forecast about 7% better per start. In
 
 ## What is open
 
-- **Does it matter who is calling?** Not shown. Inside one exchange the wearer's joins differ between voices only a little more than by chance (p .071), and voices that begin just *after* the wearer differ as much ([T-NEW](join-by-voice.md), PR number pending). Any test of a favourite caller needs that mirror.
+- **Does it matter who is calling?** Not shown. Inside one exchange the wearer's joins differ between voices only a little more than by chance (p .071), and voices that begin just *after* the wearer differ as much, which fits shared company, labels, or companions that join the wearer ([T-NEW](join-by-voice.md), PR number pending). Any test of a favourite caller needs that mirror.
 
 - **What does a third whale say after two start together?** In [the third-coda test](third-coda.md), five of 19 close starts and five of 20 staggered starts had a listed return by the preselected tag wearer. None was the very next turn after the pair. Only one date had returns after both timings, and no three callers were securely identified. In the stronger [paired recording](../../experiments/third-coda/caller-results.md), two or three callers fit the timing.
 

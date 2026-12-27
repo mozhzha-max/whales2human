@@ -1,6 +1,6 @@
 # T-NEW · Does a tagged whale join some companions more than others?
 
-**Undecided, and no sign that hearing matters.** On the Dominica tags of 2014 to 2016 a tagged whale often begins a coda within a second after another whale begins one ([T-737](wearer-join.md)). We asked if it does so with some companions more than with others of the same exchange. In 351 opportunities with 81 joins the voices differ a little more than when their labels are shuffled (spread **14.1**, shuffles usually about 10.0, **p = .071**, the plan asked for .05). Then we looked the other way round, at voices that begin just *after* the tagged whale. It cannot have reacted to those. **The same kind of difference is there, and with equal baselines it is as large: 30.5 before the cue against 30.3 after it.** So some whales do start close to the tagged one more often than others, but in either order. That looks like company or labelling, not like an answer.
+**Undecided. No preference of the tagged whale is shown, and the order of the two starts does not tell who follows whom.** On the Dominica tags of 2014 to 2016 a tagged whale often begins a coda within a second after another whale begins one ([T-737](wearer-join.md)). We asked if it does so with some companions more than with others of the same exchange. In 351 opportunities with 81 joins the voices differ a little more than when their labels are shuffled (spread **14.1**, shuffles usually about 10.0, **p = .071**, the plan asked for .05). Then we looked the other way round, at voices that begin just *after* the tagged whale. It cannot have reacted to those, though they can have reacted to it. **The same kind of difference is there, and with equal baselines it is as large: 30.5 before the cue against 30.3 after it.** So some whales do start close to the tagged one more often than others, but in either order. Three readings fit equally well: some whales keep closer company, the caller labels depend on overlaps, or particular companions join the tagged whale, perhaps both sides each other.
 
 @mozhzha-max with an AI coding agent that chose the question, wrote the plan and programs and ran them · 27 December 2026 · PR number pending · [plan, public before the score](../../experiments/join-by-voice/plan.md) ([commit](https://github.com/mozhzha-max/whales2human/commit/15e466590a258aeb4f26583df8ba9ae4305dc231)) · [output](../../experiments/join-by-voice/output.txt) · [replay](../../experiments/README.md#join-by-voice) · **exploratory: every recording was used before**
 
@@ -35,14 +35,15 @@ If the wearer attends to particular whales, its joins should gather on some voic
 | With cues that share a click with a wearer coda | 115 of 401 | 18.61 | .012 |
 | **Mirror: the wearer began in the second *before* the voice** | 83 of 468 | **30.46** | **.0015** (.0004 in the second program) |
 
-- **The mirror is the clearest number of this page.** The plan says that a preference may be called a possible reaction only if the mirror is quiet. It is not.
+- **The mirror is the clearest number of this page.** The plan says that a preference may be called a possible reaction of the wearer only if the mirror is quiet. It is not.
+- **But the mirror is not free of reaction. The plan missed this,** and it was pointed out after the first version of this page. The wearer cannot have reacted to a voice that begins after it, but that voice can have reacted to the wearer. If particular companions join the wearer, or both sides join each other, both numbers rise together. So equal spreads do not rule out a reaction on either side. They show that a spread after the cue alone is no evidence for one.
 - **The lead gets weaker where a reaction should be clearest,** without the fastest fifth of a second, and does not get weaker in the wrong window.
 - **It grows with the doubtful cues.** Where two codas overlap, one click can stand in both rows, and the choice of a caller number may depend on the overlap itself.
 
 **Chosen after the score** ([output](../../experiments/join-by-voice/posthoc.txt)):
 
 - **Is the mirror only larger because it has a poorer baseline?** Yes, and that makes the point sharper. It cannot use the time since the wearer's last coda, because that is its outcome. With the same two inputs, recent calling by others and by the wearer, both directions give the same: **30.30 after the cue and 30.46 before it** (p .0002 and .001). The wearer's own clock then takes away half of the first number. So voices differ mostly in *when* in the wearer's cycle they call.
-- **The verdict stands near its line.** The plan's words "ridge penalty 1" can be read in two ways. The program that was public before the score puts 1 on b²/2 and gives p = .071. With 1 on b² it is .042, and without a penalty .190. With .042 the plan's rule would read "preference shown", and the mirror would then name it shared company.
+- **The verdict stands near its line.** The plan's words "ridge penalty 1" can be read in two ways. The program that was public before the score puts 1 on b²/2 and gives p = .071. With 1 on b² it is .042, and without a penalty .190. With .042 the plan's rule would read "preference shown", and the mirror would then name it shared company in the words of the plan, which left out companions that join the wearer.
 - **Is it simply the busiest voice?** Partly. The voice with most opportunities has 66 joins against 57.0 expected, all the others 15 against 24.0. In the mirror it is 64 against 52.1.
 - **Are the same voices ahead in both directions?** Not clearly. 31 voices lean the same way and 12 the opposite way, p .10.
 
@@ -50,6 +51,7 @@ If the wearer attends to particular whales, its joins should gather on some voic
 
 ## What this does not show
 
+- **Nor does it show that nobody reacts.** Shared company, labels that depend on overlap, companions that join the wearer selectively, and joining on both sides all predict what we see.
 - **The strongest limit is the caller number.** Voices are labels that annotators gave from a single tag, not whales known in another way. On tags with public sound the wearer's label behaves like one of loudness ([known faults](../../tools/known-faults.md)). If a number depends on overlap or loudness, voices can differ without any whale preferring another.
 - Nothing says that the wearer heard a cue late enough to use it. The order on the wearer's tag is only the order of arrival there.
 - In the mirror a wearer coda is nearly always still sounding when the voice begins. Only 5 of the 83 cases remain without those. So it compares overlaps with overlaps, and says nothing about voices that begin after the wearer has finished.
@@ -58,7 +60,7 @@ If the wearer attends to particular whales, its joins should gather on some voic
 
 ## Next test
 
-Two tagged whales that call to each other and a third caller nearby, each named without loudness, for example by direction. Then ask whether the wearer's joins gather on one partner *after* that partner's sound has arrived and more than *before* it. Any test of a "favourite" caller needs this mirror. Without it these data would have looked like a lead.
+Two tagged whales that call to each other and a third caller nearby, each named without loudness, for example by direction. Then ask whether the wearer's joins gather on one partner *after* that partner's sound has arrived and more than *before* it, and the same for the partner on its own tag. With both whales tagged, each side's reaction can be scored apart. With one tag the mirror mixes the partner's reaction with shared company. Still, any test of a "favourite" caller needs it: without it these data would have looked like a lead.
 
 ## Checks
 
