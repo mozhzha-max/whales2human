@@ -1,0 +1,6 @@
+sd 0.0: p <= .05 in spread 3% gain 4% spread in blocks 4% gain in blocks 3%
+sd 0.4: p <= .05 in spread 14% gain 13% spread in blocks 17% gain in blocks 15%
+sd 0.6: p <= .05 in spread 39% gain 42% spread in blocks 19% gain in blocks 22%
+sd 0.8: p <= .05 in spread 50% gain 49% spread in blocks 37% gain in blocks 37%
+sd 1.0: p <= .05 in spread 71% gain 70% spread in blocks 68% gain in blocks 68%
+sd 1.3: p <= .05 in spread 92% gain 93% spread in blocks 84% gain in blocks 81%
